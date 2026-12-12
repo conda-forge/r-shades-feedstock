@@ -3,7 +3,7 @@
 
 package:
   name: r-shades
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 848398c2e1c10e9c95582841867bb3d1143ff8495047fab03313fe239feed2ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
